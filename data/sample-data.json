@@ -1,0 +1,53 @@
+{
+  "profile": {
+    "name": "김철수",
+    "age": 50,
+    "retirementAge": 60,
+    "spouseAge": 48
+  },
+  "assets": {
+    "totalAssets": 650000,
+    "realEstate": 450000,
+    "financial": 150000,
+    "other": 50000
+  },
+  "cashflow": {
+    "annualIncome": 9600,
+    "annualExpense": 7200,
+    "incomeBreakdown": [
+      { "name": "근로소득", "value": 7200 },
+      { "name": "임대소득", "value": 1800 },
+      { "name": "금융소득", "value": 600 }
+    ],
+    "expenseBreakdown": [
+      { "name": "생활비", "value": 3600 },
+      { "name": "주거비", "value": 1200 },
+      { "name": "교육비", "value": 1200 },
+      { "name": "의료비", "value": 600 },
+      { "name": "기타", "value": 600 }
+    ]
+  },
+  "debt": {
+    "totalDebt": 15000,
+    "items": [
+      { "name": "주택담보대출", "amount": 12000, "rate": 4.2 },
+      { "name": "신용대출", "amount": 3000, "rate": 5.5 }
+    ]
+  },
+  "retirement": {
+    "targetAssets": 800000,
+    "retirementAge": 60,
+    "expectedMonthlyExpense": 400,
+    "lifeExpectancy": 90
+  },
+  "portfolio": {
+    "investorType": "균형추구형",
+    "riskTolerance": 50,
+    "holdings": [
+      { "name": "국내주식", "value": 45000, "ratio": 30 },
+      { "name": "해외주식", "value": 30000, "ratio": 20 },
+      { "name": "채권", "value": 45000, "ratio": 30 },
+      { "name": "예금", "value": 30000, "ratio": 20 }
+    ]
+  }
+}
